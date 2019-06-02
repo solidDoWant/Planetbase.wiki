@@ -2,7 +2,7 @@
 ##  NOTICE
 This process will change SIGNIFICANTLY within the next couple of updates to the mod patcher. Check back here for more info regularly.
 
-Modding is pretty simple. Unfortunately though, because I haven't finished documenting everything, I will only be writing about how to setup the modding environment for now. More (and better) tutorials will come after the modpatcher and documentation is finished. For now, if you have any questions, you can find me on Discord on the Planetbase server, on steam at http://steamcommunity.com/id/TheiInTEAM/ or you can create an issue on Github.
+Modding is pretty simple. Unfortunately though, because I haven't finished documenting everything, I will only be writing about how to setup the modding environment for now. More (and better) tutorials will come after the modpatcher and documentation is finished. For now, if you have any questions, you can find me on Discord at https://discord.gg/EW47zVn, on Steam at http://steamcommunity.com/id/TheiInTEAM/ or you can create an issue on Github.
 
 Setup
 1. Patch your Planetbase install with the patcher [here](https://github.com/solidDoWant/Planetbase-Modpatcher)
